@@ -929,4 +929,8 @@ TupleParamFcnOne       == [x, y \in {1}, <<a, b>> \in {<<3, 4>>} |-> a]
 TupleParamFcnOneForall == ~ \A t \in DOMAIN TupleParamFcnOne : FALSE
 TupleParamFcnOneRange  == {TupleParamFcnOne[t] : t \in DOMAIN TupleParamFcnOne} = {3}
 
+\* Specifying Systems defines a \div b only for b > 0.
+\* https://github.com/tlaplus/tlaplus/issues/721
+DivNegDivisor == 5 \div (-2) \in Int
+
 =============================================================================

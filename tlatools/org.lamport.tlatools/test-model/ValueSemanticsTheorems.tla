@@ -1451,6 +1451,12 @@ THEOREM ConcatEmptyRight == Cases!ConcatEmptyRight
 THEOREM DivPos == Cases!DivPos
   BY SMT DEF Cases!DivPos
 
+\* The standard division rule requires a remainder in 0..(b - 1).
+\* For b = -2 this interval is empty, so Cases!DivNegDivisor is unspecified.
+THEOREM DivNegDivisorNoQuotient ==
+  ~(\E q \in Int : \E r \in 0..((-2) - 1) : 5 = (-2) * q + r)
+  BY SMT
+
 THEOREM ModPos == Cases!ModPos
   BY SMT DEF Cases!ModPos
 
