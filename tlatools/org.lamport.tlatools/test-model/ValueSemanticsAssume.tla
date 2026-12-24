@@ -415,8 +415,8 @@ ASSUME FcnDomainOrder
 ASSUME NestedRcdExcept
 ASSUME ConcatEmptyRight
 ASSUME DivPos
-\* ASSUME AssertError("The second argument of \\div should be a positive number, but instead it is:\n-2",
-\*                    DivNegDivisor)
+ASSUME AssertError("The second argument of \\div should be a positive number, but instead it is:\n-2",
+                   DivNegDivisor)
 ASSUME ModPos
 ASSUME UnionIntervals
 ASSUME CardNatIntPair
